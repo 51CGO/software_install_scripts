@@ -1,0 +1,9 @@
+[Desktop Entry]
+Name=Joplin
+Comment=Note-taking application
+Exec=/opt/joplin/joplin
+Icon=/opt/joplin/joplin.svg
+Terminal=false
+Type=Application
+Categories=Network
+StartupNotify=true

@@ -1,0 +1,9 @@
+[Desktop Entry]
+Name=Betterbird
+Comment=Betterbird
+Exec=/opt/betterbird/betterbird
+Icon=/opt/betterbird/chrome/icons/default/default.svg
+Terminal=false
+Type=Application
+Categories=Network
+StartupNotify=true
